@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kolkretsen">
+<rect width="64" height="64" rx="14" fill="#2F6E62"/>
+<g fill="none" stroke="#FBF7EF" stroke-width="3.4">
+<ellipse cx="32" cy="32" rx="21" ry="12" transform="rotate(20 32 32)"/>
+<ellipse cx="32" cy="32" rx="21" ry="12" transform="rotate(80 32 32)"/>
+<ellipse cx="32" cy="32" rx="21" ry="12" transform="rotate(140 32 32)"/>
+</g>
+<circle cx="32" cy="32" r="7" fill="#FBF7EF"/>
+<circle cx="32" cy="32" r="3" fill="#2F6E62"/>
+<circle cx="52" cy="12" r="4" fill="#E8B94A"/>
+</svg>
