@@ -102,3 +102,14 @@ h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
   #svar{flex-direction:column;gap:8px}
   .svarKnapp{min-height:56px;font-size:1rem;border-top-width:8px;padding:8px 10px}
 }
+/* Narrow screen: the game gets the whole width. The HUD is at least as tall as
+   Skolappar's Kotten corner (80 × 80 px), so nothing below it reaches the corner. */
+@media (max-width:700px){
+  #spel{padding-left:12px}
+  #hud{padding-left:calc(88px + env(safe-area-inset-left));min-height:calc(80px + env(safe-area-inset-top));gap:8px}
+  #nivaKnapp{min-width:0;padding:8px 12px}
+  #prickar{gap:4px}
+}
+
+/* Kottens hörn: on a narrow screen the start text begins below its 80 × 80 px */
+@media (max-width:600px){.startinre{padding-top:72px}}
